@@ -1,0 +1,20 @@
+body {
+    margin: 1rem;
+    color: #000;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main { max-width: 54rem; margin: 2rem auto; }
+h1 { color: teal; }
+.panel { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+td, th { border: 1px solid #000; padding: .5rem; }
+th[scope="row"] { font-weight: normal; }
+.money { text-align: right; white-space: nowrap; }
+form { margin: 0; }
+button, input { font: inherit; }
+button { white-space: nowrap; }
+input[type="number"] { width: 3.5rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+nav.actions { margin-top: 1rem; }
+.total { text-align: right; }

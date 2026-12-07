@@ -1,0 +1,16 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<c:url var="shop" value="/cart"><c:param name="action" value="shop" /></c:url>
+<c:url var="cartUrl" value="/cart" />
+<c:url var="checkoutUrl" value="/cart"><c:param name="action" value="checkout" /></c:url>
+<c:url var="styles" value="/styles.css" />
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bao Music Store</title>
+    <link rel="stylesheet" href="${styles}">
+</head>
+<body>
+<main>

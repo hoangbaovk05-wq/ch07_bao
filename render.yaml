@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ch07-bao
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /

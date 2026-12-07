@@ -1,0 +1,20 @@
+target/
+out/
+.idea/
+.smarttomcat/
+*.iml
+.kotlin
+.mvn/
+*.log
+
+### Eclipse / NetBeans / VS Code ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db

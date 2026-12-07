@@ -1,0 +1,8 @@
+.git
+.idea
+.smarttomcat
+.mvn
+target
+out
+*.iml
+*.log
